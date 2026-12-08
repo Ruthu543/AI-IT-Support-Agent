@@ -231,7 +231,6 @@ N8N_APPROVAL_WEBHOOK_URL=your_approval_webhook
 N8N_APPROVAL_CALLBACK_TOKEN=your_secure_callback_token
 ```
 
-Never commit your actual `.env` file or expose API keys, database credentials, webhook secrets, or passwords.
 
 ### 5. Configure Pinecone
 
