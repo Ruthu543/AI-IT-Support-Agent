@@ -1,0 +1,12 @@
+
+2026-11-23 10:30:00 ERROR [EmployeeService] DB_CONNECTION_TIMEOUT: Database connection failed. Host=db-server-01 Service=EmployeeManagement
+
+2026-11-23 10:31:15 WARNING [ServerMonitor] HIGH_CPU_USAGE: CPU utilization reached 95%. Host=app-server-01
+
+2026-11-23 10:32:20 ERROR [PaymentService] CONNECTION_REFUSED: Unable to connect to payment gateway. Host=payment-server-01
+
+2026-11-23 10:33:10 CRITICAL [AuthService] AUTH_SERVICE_DOWN: Authentication service is unavailable. Host=auth-server-01
+
+2026-11-23 10:34:45 ERROR [EmployeeService] INTERNAL_SERVER_ERROR: HTTP 500 returned while processing employee request. Host=app-server-01
+
+2026-11-23 10:35:30 INFO [NotificationService] EMAIL_SENT: Employee notification delivered successfully.
