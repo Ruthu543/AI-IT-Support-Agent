@@ -646,10 +646,21 @@ elif page == "Incident Management":
                             and not resolution_notes.strip()
                         ):
 
-                            st.warning(
-                                "Please enter resolution notes "
-                                "before resolving the incident."
-                            )
+                            st.markdown(
+                                """
+                                <div style="
+                                background-color: #854D0E;
+                                color: #FFFFFF;
+                                padding: 15px;
+                                border-radius: 10px;
+                                font-weight: 600;
+                                margin-top: 15px;
+                            ">
+                                 ⚠ Please enter resolution notes before resolving the incident.
+                                </div>
+                                 """,
+                                  unsafe_allow_html=True
+                           )
 
                         else:
 
