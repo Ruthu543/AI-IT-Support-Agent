@@ -82,6 +82,25 @@ st.markdown("""
         color: #111827 !important;
     }
 
+    /* Keep Streamlit status messages readable in the light theme. */
+    [data-testid="stAlert"],
+    [data-testid="stAlert"] p,
+    [data-testid="stAlert"] div,
+    [data-testid="stAlert"] span {
+        color: #111827 !important;
+    }
+
+    [data-testid="stAlert"] a {
+        color: #1d4ed8 !important;
+    }
+
+    /* Ensure form controls and dropdown text remain readable. */
+    [data-testid="stMain"] [data-baseweb="select"] *,
+    [data-testid="stMain"] [data-baseweb="input"] *,
+    [data-testid="stMain"] [data-baseweb="textarea"] * {
+        color: #111827 !important;
+    }
+
     [data-testid="stMain"] textarea,
     [data-testid="stMain"] input {
         color: #111827 !important;
@@ -417,20 +436,19 @@ elif page == "Log Analyzer":
 
                     st.markdown(
                         """
-                          <div style="
-                           background-color: #064E3B;
-                           color: #FFFFFF;
-                           padding: 15px;
-                           border-radius: 10px;
-                           font-weight: 600;
-                           margin-bottom: 20px;
-                          ">
-                           ✓ Log analysis completed successfully!
-                         </div>
-                          """,
+                        <div style="
+                            background-color: #064E3B;
+                            color: #FFFFFF !important;
+                            padding: 15px;
+                            border-radius: 10px;
+                            font-weight: 600;
+                            margin-bottom: 20px;
+                        ">
+                            ✓ Log analysis completed successfully!
+                        </div>
+                        """,
                         unsafe_allow_html=True
-            )
-                    
+                    )
 
                     st.subheader("Analysis Results")
                     st.json(result)
@@ -649,18 +667,18 @@ elif page == "Incident Management":
                             st.markdown(
                                 """
                                 <div style="
-                                background-color: #854D0E;
-                                color: #FFFFFF;
-                                padding: 15px;
-                                border-radius: 10px;
-                                font-weight: 600;
-                                margin-top: 15px;
-                            ">
-                                 ⚠ Please enter resolution notes before resolving the incident.
+                                    background-color: #854D0E;
+                                    color: #FFFFFF !important;
+                                    padding: 15px;
+                                    border-radius: 10px;
+                                    font-weight: 600;
+                                    margin-top: 15px;
+                                ">
+                                    ⚠ Please enter resolution notes before resolving the incident.
                                 </div>
-                                 """,
-                                  unsafe_allow_html=True
-                           )
+                                """,
+                                unsafe_allow_html=True
+                            )
 
                         else:
 
