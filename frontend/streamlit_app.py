@@ -415,9 +415,22 @@ elif page == "Log Analyzer":
 
                     result = response.json()
 
-                    st.success(
-                        "Log analysis completed successfully!"
-                    )
+                    st.markdown(
+                        """
+                          <div style="
+                           background-color: #064E3B;
+                           color: #FFFFFF;
+                           padding: 15px;
+                           border-radius: 10px;
+                           font-weight: 600;
+                           margin-bottom: 20px;
+                          ">
+                           ✓ Log analysis completed successfully!
+                         </div>
+                          """,
+                        unsafe_allow_html=True
+            )
+                    
 
                     st.subheader("Analysis Results")
                     st.json(result)
