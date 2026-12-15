@@ -417,7 +417,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-<<<<<<< HEAD
+## HEAD
 ⭐ If you find this project useful, consider giving the repository a star!
 =======
 ⭐ If you find this project useful, consider giving the repository a star!
