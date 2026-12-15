@@ -415,9 +415,4 @@ Project Repository: [AI-IT-Support-Agent](https://github.com/Ruthu543/AI-IT-Supp
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
-
-## HEAD
 ⭐ If you find this project useful, consider giving the repository a star!
-=======
-⭐ If you find this project useful, consider giving the repository a star!
->>>>>>> 0e8808e653567ac0db3652dc4f301473b8b47948
